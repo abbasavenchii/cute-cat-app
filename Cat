@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Are So Cute!</title>
+    <style>
+        body {
+            background-color: pink;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: white;
+        }
+        h1 {
+            font-size: 2.5em;
+        }
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+        button {
+            background-color: white;
+            color: pink;
+            border: none;
+            padding: 15px 25px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #ffe6f0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hi Bestie 💖</h1>
+    <p>You are the cutest human alive! 😻</p>
+    <img src="https://placekitten.com/400/400" alt="Cute cat">
+    <br>
+    <button onclick="alert('Yes! You are super cute! 😽💞')">Click if you agree</button>
+</body>
+</html>
